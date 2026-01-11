@@ -29,7 +29,7 @@ Hidden-Evidences adalah prototype game investigasi bergaya noir dengan estetika 
 
 ---
 
-# ⌨️ Kontrol (Default / Rekomendasi)
+# ⌨️ Kontrol
 - **Gerak (point-and-click):** Klik kiri pada area kosong / nav-point.   
 
 ---
@@ -41,7 +41,8 @@ Hidden-Evidences adalah prototype game investigasi bergaya noir dengan estetika 
 
 ---
 
-# 📁 Struktur Repository (disarankan)
+# 📁 Struktur Repository 
+```bash
 Assets
 /Art
 /Sprites
@@ -58,7 +59,7 @@ Assets
 README.md
 LICENSE
 .gitignore
-
+```
 ---
 
 # 🛠️ Persyaratan & Setup
@@ -71,3 +72,4 @@ LICENSE
 git clone https://github.com/Raiiynn/Hidden-Evidences.git
 cd Hidden-Evidences
 ```
+
